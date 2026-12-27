@@ -1,0 +1,34 @@
+{
+ "format": 1,
+ "games": [
+  {
+   "id": "county-line",
+   "name": "County Line",
+   "line": "Appalachia, 1927. A handful of people, one truck and very little money.",
+   "accent": "#D2A65A",
+   "face": "Georgia",
+   "exe": "CountyLine/Binaries/Win64/CountyLine-Win64-Shipping.exe",
+   "play": "-UserDir=\"{saves}/\"",
+   "join": "-UserDir=\"{saves}/\" -JoinServer",
+   "before": "CountyLineOfficial"
+  },
+  {
+   "id": "bellwake",
+   "name": "Bellwake",
+   "line": "Ring the bell, wake the valley.",
+   "accent": "#E3B34C",
+   "face": "Palatino Linotype",
+   "exe": "Bellwake/Binaries/Win64/Bellwake-Win64-Shipping.exe",
+   "saves": "Bellwake"
+  },
+  {
+   "id": "pirate-game",
+   "name": "Pirate Game",
+   "line": "Washed ashore with nothing. Build, sail and fight your way back.",
+   "accent": "#5CC8C2",
+   "face": "Constantia",
+   "exe": "PirateGame/Binaries/Win64/PirateGame-Win64-Shipping.exe",
+   "saves": "PirateGame"
+  }
+ ]
+}
