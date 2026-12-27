@@ -43,7 +43,12 @@
       ]
      ]
     }
-   ]
+   ],
+   "server": {
+    "name": "Mill Creek",
+    "address": "analyzing-iq.tun.ply.gg:9084",
+    "asking": "analyzing-landscaping.tun.ply.gg:9088"
+   }
   },
   {
    "id": "bellwake",
