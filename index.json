@@ -11,7 +11,39 @@
    "play": "-UserDir=\"{saves}/\"",
    "join": "-UserDir=\"{saves}/\" -JoinServer",
    "open": " -OpenCounty=\"{slot}\"",
-   "before": "CountyLineOfficial"
+   "before": "CountyLineOfficial",
+   "build": "20261227-155711-0bb3abae",
+   "number": "0.9.1",
+   "date": "December 27",
+   "files": "https://github.com/TallTeezSteez/draftline-games/releases/download/county-line-20261227-155711-0bb3abae/files.txt",
+   "sha256": "a0dad3f2d10d8c2c2125d8a5c14faa926154a8652b0d726feb901f9277c42115",
+   "size": 3047861908,
+   "download": 2870764961,
+   "notes": [
+    {
+     "build": "20261227-155711-0bb3abae",
+     "number": "0.9.1",
+     "date": "December 27",
+     "lines": [
+      [
+       "First version",
+       "Welcome to County Line. It is 1927 in the mountains, and your family has a truck, a few dollars and one valley to make a living in."
+      ],
+      [
+       "Alone or together",
+       "Start a county of your own, or press Join Mill Creek to share one with everybody else. You need the friends' code only for that."
+      ],
+      [
+       "Still being built",
+       "Things will look odd and some will break. Press Send feedback in the launcher and say what happened. It all gets read."
+      ],
+      [
+       "Runs slowly?",
+       "Open Settings in the game and turn Picture quality down a step or two."
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "bellwake",
