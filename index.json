@@ -10,6 +10,7 @@
    "exe": "CountyLine/Binaries/Win64/CountyLine-Win64-Shipping.exe",
    "play": "-UserDir=\"{saves}/\"",
    "join": "-UserDir=\"{saves}/\" -JoinServer",
+   "open": " -OpenCounty=\"{slot}\"",
    "before": "CountyLineOfficial"
   },
   {
@@ -19,7 +20,17 @@
    "accent": "#E3B34C",
    "face": "Palatino Linotype",
    "exe": "Bellwake/Binaries/Win64/Bellwake-Win64-Shipping.exe",
-   "saves": "Bellwake"
+   "saves": "Bellwake",
+   "parts": [
+    "Progress",
+    "Wizards",
+    "Captures",
+    "solo",
+    "host",
+    "guest",
+    "*.json"
+   ],
+   "play": "/Engine/Maps/Entry -Willowmere -WillowBloom -FirstFlight -Stormglass -NoSplash -NoScreenMessages -NoIni -windowed -ResX=1600 -ResY=900 -BWPrivate -MULTIHOME=127.0.0.1 -UserDir=\"{saves}/\""
   },
   {
    "id": "pirate-game",
@@ -28,7 +39,13 @@
    "accent": "#5CC8C2",
    "face": "Constantia",
    "exe": "PirateGame/Binaries/Win64/PirateGame-Win64-Shipping.exe",
-   "saves": "PirateGame"
+   "saves": "PirateGame",
+   "parts": [
+    "menu.ini"
+   ],
+   "play": "-UserDir=\"{saves}/\""
   }
- ]
+ ],
+ "salt": "g16L7l98GBT0vNnREqzirw==",
+ "locked": "ZM21NI9AqZIgr/Xq4wpPnHF9SFVr7ROo"
 }
