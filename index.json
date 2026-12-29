@@ -86,8 +86,8 @@
  "salt": "g16L7l98GBT0vNnREqzirw==",
  "locked": "ZM21NI9AqZIgr/Xq4wpPnHF9SFVr7ROo",
  "launcher": {
-  "version": "1.0.0",
-  "url": "https://github.com/TallTeezSteez/draftline-games/releases/download/launcher-1.0.0/Draftline-Launcher.exe",
-  "sha256": "70124d7274a11298f7cdba27722b8e4431a007c78924bedb093554b2220e14a6"
+  "version": "1.4.0",
+  "url": "https://github.com/TallTeezSteez/draftline-games/releases/download/launcher-1.4.0/Draftline-Launcher.exe",
+  "sha256": "b9d1d6e6f4eca254b2f1927b607bd8940ec892b38e6332ae61652791b9630322"
  }
 }
