@@ -52,11 +52,8 @@
   },
   {
    "id": "bellwake",
-   "name": "Bellwake",
-   "line": "Ring the bell, wake the valley.",
-   "accent": "#E3B34C",
-   "face": "Palatino Linotype",
    "exe": "Bellwake/Binaries/Win64/Bellwake-Win64-Shipping.exe",
+   "play": "/Engine/Maps/Entry -Willowmere -WillowBloom -FirstFlight -Stormglass -NoSplash -NoScreenMessages -NoIni -windowed -ResX=1600 -ResY=900 -BWPrivate -MULTIHOME=127.0.0.1 -UserDir=\"{saves}/\"",
    "saves": "Bellwake",
    "parts": [
     "Progress",
@@ -67,20 +64,84 @@
     "guest",
     "*.json"
    ],
-   "play": "/Engine/Maps/Entry -Willowmere -WillowBloom -FirstFlight -Stormglass -NoSplash -NoScreenMessages -NoIni -windowed -ResX=1600 -ResY=900 -BWPrivate -MULTIHOME=127.0.0.1 -UserDir=\"{saves}/\""
+   "name": "Bellwake",
+   "line": "Ring the bell, wake the valley.",
+   "accent": "#E3B34C",
+   "face": "Palatino Linotype",
+   "story": [
+    "Long ago the world of Aetherra broke apart. What is left of it floats in the open sky, island beside island, and great bells keep the ground steady under everybody's feet.",
+    "You are a student of magic at Aurelia Academy. Below it lies Willowmere, a town on a lake, with fresh bread, boats at the pier and a market around a brass bell. You could spend a whole day there and never open a book.",
+    "Your first spell is a small one. Fold a page, and it flies away as a living bird. The next ones you find by asking, by trying, and by walking farther than you meant to: over the bridge, into the Whisperwood, up to where the storms are.",
+    "When the bell rings, the whole town hears it. Only you hear a second one under it, much lower. Nobody can tell you where it comes from.",
+    "Some things were never meant to be forgotten."
+   ]
   },
   {
    "id": "pirate-game",
-   "name": "Pirate Game",
-   "line": "Washed ashore with nothing. Build, sail and fight your way back.",
-   "accent": "#5CC8C2",
-   "face": "Constantia",
    "exe": "PirateGame/Binaries/Win64/PirateGame-Win64-Shipping.exe",
+   "play": "-UserDir=\"{saves}/\"",
    "saves": "PirateGame",
    "parts": [
     "menu.ini"
    ],
-   "play": "-UserDir=\"{saves}/\""
+   "name": "Pirate Game",
+   "line": "Washed ashore with nothing. Build, sail and fight your way back.",
+   "accent": "#5CC8C2",
+   "face": "Constantia",
+   "story": [
+    "The Caribbean, 1774. You come ashore in a quiet cove, on an island that is on no chart. There is a wrecked boat in the sand, a campfire that went cold, and jungle behind it.",
+    "You have no shoes, no ship and nobody to ask. Old paths lead up through the trees to the bluff, and nobody remembers who cut them.",
+    "So you begin with your hands. Find water and something to eat, make your first tools, and build a place that keeps the rain off. Then build something that floats.",
+    "Past the reef is open sea, with weather, other ships and people who take what they can. Learn to sail, learn to fight, and see how far from this beach you get."
+   ]
+  },
+  {
+   "id": "vesper",
+   "exe": "Vesper/Binaries/Win64/Vesper-Win64-Shipping.exe",
+   "play": "-UserDir=\"{saves}/\"",
+   "name": "Vesper",
+   "line": "Brineback remembers a wave that never reached the shore.",
+   "about": "Vesper: The Lost Crossing is a single-player adventure set in the harbor town of Breakwater. Explore on foot with Brineback, a blue creature with a nose for trouble. Match the pictures on old cards to the streets around you to find hidden paths, or head to the court and use those cards to call moves in the Breakwater Cup. When the tide goes out, follow the brass marks under Pier 6.\n\nThis early build is a work in progress. The full adventure and Cup matches are still in development.",
+   "accent": "#6FC8B4",
+   "face": "Constantia",
+   "story": [
+    "Your grandfather polishes every Core that comes through his card shop. In all the years you’ve lived upstairs, you’ve never seen him polish the championship cup in the window.",
+    "On the morning you register for the Breakwater Cup, Mara walks into the shop with a white heron’s Core in her hand. She points to the trophy. “That’s my mother’s.”",
+    "Twelve years ago, in the final, Nessa sent her Glasswing across the boundary to shield your grandfather’s Brineback. The league called it a fix. Your grandfather took the title. Every year the town plays the same ten seconds of commentary.",
+    "Mara challenges you to a practice duel at Pier 6. Just as the score locks, the ferry horn sounds. Brineback throws up a wall of spray to protect Glasswing. Both creatures duck. Beyond the pier, the water is perfectly flat.",
+    "Two creatures stood on that court. In the salt at your feet, you count three wakes."
+   ],
+   "picture": "https://raw.githubusercontent.com/TallTeezSteez/draftline-games/main/pictures/vesper-9f0419636ce5.jpg"
+  },
+  {
+   "id": "word-storm",
+   "exe": "WordStorm.exe",
+   "play": "",
+   "name": "Word Storm",
+   "line": "Type the falling words before they hit your orb.",
+   "about": "Type falling words to protect your orb. Survive Storm, explore 20 Journey levels, race through Blitz or try the Daily Challenge. Type to move and fight in Stormvale. Continue from unlocked Storm waves. Type recent news on topics you pick or take a one-minute typing test. Only fresh news needs a connection.",
+   "accent": "#CBA6F7",
+   "face": "Segoe UI",
+   "story": [
+    "At first, the rain falls one letter at a time. Then the letters gather into words, and every one of them is headed straight for the little orb below the clouds.",
+    "Your keyboard is the lightning rod. Finish a word and a flash of light clears it from the sky. The storm keeps building. How long can you keep the orb alight?"
+   ],
+   "picture": "https://raw.githubusercontent.com/TallTeezSteez/draftline-games/main/pictures/word-storm-cb73ef720958.png"
+  },
+  {
+   "id": "overdue",
+   "exe": "Overdue/Binaries/Win64/Overdue-Win64-Shipping.exe",
+   "play": "-UserDir=\"{saves}/\"",
+   "name": "Overdue",
+   "line": "Your plane went down. So did theirs.",
+   "about": "A realistic survival game in one huge Alaskan valley, seen through your own eyes. Loot, hunt and build a home out of your own airplane. You share the valley with six computer-run rivals who live by the same rules as you.",
+   "accent": "#E0963C",
+   "face": "Bahnschrift",
+   "story": [
+    "Alaska, September 1997. You crash on a hunting trip with three friends and wake up alone on a gravel bar. Your watch says two days have gone by. There is a blanket over you that isn’t yours.",
+    "Smoke is rising from three chimneys up the valley, and nobody is supposed to live here. Find your friends, stay warm, and don’t get followed home. Somebody out there has already seen your fire."
+   ],
+   "picture": "https://raw.githubusercontent.com/TallTeezSteez/draftline-games/main/pictures/overdue-1234b3077401.jpg"
   }
  ],
  "salt": "g16L7l98GBT0vNnREqzirw==",
